@@ -1,4 +1,5 @@
 import json
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -92,17 +93,17 @@ def codechef():
         response = get(item["url"])
         html = response.text
         patterns = [
-            r"Total\\s+Problems\\s+Solved\\s*</[^>]+>\\s*<[^>]*>\\s*([\\d,]+)",
-            r"Total Problems Solved[^0-9]{0,160}([\\d,]+)",
-            r"Fully\\s+Solved[^0-9]{0,120}([\\d,]+)",
+            r"Total\s+Problems\s+Solved\s*</[^>]+>\s*<[^>]*>\s*([\d,]+)",
+            r"Total Problems Solved[^0-9]{0,160}([\d,]+)",
+            r"Fully\s+Solved[^0-9]{0,120}([\d,]+)",
         ]
         for pattern in patterns:
-            match = __import__("re").search(pattern, html, __import__("re").I | __import__("re").S)
+            match = re.search(pattern, html, re.I | re.S)
             if match:
                 item["solved"] = int(match.group(1).replace(",", ""))
                 break
-        rating = __import__("re").search(r"""class=["']rating-number["'][^>]*>\\s*(\\d+)""", html, __import__("re").I)
-        stars = __import__("re").search(r"(\\d)★", html)
+        rating = re.search(r"""class=["']rating-number["'][^>]*>\s*(\d+)""", html, re.I)
+        stars = re.search(r"(\d)★", html)
         if rating:
             item["rating"] = int(rating.group(1))
         if stars:
