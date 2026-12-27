@@ -1,0 +1,9 @@
+{
+  "updated_at": null,
+  "platforms": [
+    {"name":"Codeforces","handle":"sayansamantabirth2005","url":"https://codeforces.com/profile/sayansamantabirth2005","solved":null,"rating":null},
+    {"name":"LeetCode","handle":"YutaOkk0tsu","url":"https://leetcode.com/u/YutaOkk0tsu/","solved":null,"rating":null},
+    {"name":"CodeChef","handle":"sayan1e9plus7","url":"https://www.codechef.com/users/sayan1e9plus7","solved":null,"rating":null},
+    {"name":"Codolio","handle":"SayanCoder1e9_05","url":"https://codolio.com/profile/SayanCoder1e9_05","solved":null,"rating":null,"note":"Aggregate profile; excluded from totals to avoid double counting."}
+  ]
+}
