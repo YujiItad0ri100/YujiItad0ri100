@@ -12,14 +12,13 @@
 <img src="https://raw.githubusercontent.com/YujiItad0ri100/YujiItad0ri100/main/assets/typing.svg" width="100%" alt="Animated introduction" />
 
 <p>
-  <a href="https://github.com/YujiItad0ri100"><img src="https://img.shields.io/badge/GitHub-YujiItad0ri100-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="https://github.com/YujiItad0ri100"><img src="https://raw.githubusercontent.com/YujiItad0ri100/YujiItad0ri100/main/assets/github-profile.svg" width="180" height="40" alt="Explore GitHub profile" /></a>
   <a href="https://codeforces.com/profile/sayansamantabirth2005"><img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
   <a href="https://leetcode.com/u/YutaOkk0tsu/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://www.codechef.com/users/sayan1e9plus7"><img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef" alt="CodeChef" /></a>
-  <a href="https://github.com/YujiItad0ri100?tab=repositories"><img src="https://img.shields.io/badge/Explore-My_Projects-2ea44f?style=for-the-badge&logo=github" alt="Projects" /></a>
+  <a href="https://github.com/YujiItad0ri100?tab=repositories"><img src="https://raw.githubusercontent.com/YujiItad0ri100/YujiItad0ri100/main/assets/featured-projects.svg" width="220" height="48" alt="Explore featured projects" /></a>
 </p>
 
-![Profile views](https://komarev.com/ghpvc/?username=YujiItad0ri100&style=flat-square&color=blueviolet)
 
 </div>
 
@@ -116,21 +115,13 @@ A few projects that represent the areas I enjoy working in:
 
 <br/>
 
-<a href="https://codeforces.com/profile/sayansamantabirth2005">
-  <img src="https://img.shields.io/badge/Codeforces-sayansamantabirth2005-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces profile" />
-</a>
-<a href="https://leetcode.com/u/YutaOkk0tsu/">
-  <img src="https://img.shields.io/badge/LeetCode-YutaOkk0tsu-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile" />
-</a>
-<a href="https://www.codechef.com/users/sayan1e9plus7">
-  <img src="https://img.shields.io/badge/CodeChef-sayan1e9plus7-5B4638?style=for-the-badge&logo=codechef" alt="CodeChef profile" />
-</a>
-<a href="https://codolio.com/profile/SayanCoder1e9_05">
-  <img src="https://img.shields.io/badge/Codolio-Profile-4169E1?style=for-the-badge" alt="Codolio profile" />
-</a>
-<a href="https://yujiitad0ri100.github.io/YujiItad0ri100/">
-  <img src="https://img.shields.io/badge/Interactive-Multi--platform_Dashboard-2ea44f?style=for-the-badge" alt="Interactive coding dashboard" />
-</a>
+<p>
+  <a href="https://codeforces.com/profile/sayansamantabirth2005">Codeforces</a> ·
+  <a href="https://leetcode.com/u/YutaOkk0tsu/">LeetCode</a> ·
+  <a href="https://www.codechef.com/users/sayan1e9plus7">CodeChef</a> ·
+  <a href="https://codolio.com/profile/SayanCoder1e9_05">Codolio</a> ·
+  <a href="https://yujiitad0ri100.github.io/YujiItad0ri100/">Interactive coding dashboard</a>
+</p>
 
 </div>
 
@@ -139,12 +130,10 @@ A few projects that represent the areas I enjoy working in:
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YujiItad0ri100&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YujiItad0ri100&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=YujiItad0ri100&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<a href="https://github.com/YujiItad0ri100?tab=repositories">
+  <img src="https://raw.githubusercontent.com/YujiItad0ri100/YujiItad0ri100/main/assets/github-profile.svg" width="220" height="48" alt="Explore GitHub profile and repositories" />
+</a>
+<p>Explore my <a href="https://github.com/YujiItad0ri100?tab=repositories">repositories</a> and <a href="https://github.com/YujiItad0ri100?tab=activity">recent activity</a> directly on GitHub.</p>
 
 </div>
 
