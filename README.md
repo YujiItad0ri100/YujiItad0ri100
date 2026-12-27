@@ -119,7 +119,7 @@ Explore a sortable, multi-platform view of my competitive programming progress, 
 ## 🔗 Coding Profiles
 
 - [LeetCode — YutaOkk0tsu](https://leetcode.com/u/YutaOkk0tsu/)
-- [CodeChef — say an1e9plus7](https://www.codechef.com/users/sayan1e9plus7)
+- [CodeChef — sayan1e9plus7](https://www.codechef.com/users/sayan1e9plus7)
 - [Codolio — SayanCoder1e9_05](https://codolio.com/profile/SayanCoder1e9_05)
 
 ## 🧠 Competitive Programming
