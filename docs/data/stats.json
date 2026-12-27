@@ -1,9 +1,44 @@
 {
-  "updated_at": null,
+  "updated_at": "2026-12-27T17:57:40.537378+00:00",
+  "successful_platforms": 3,
   "platforms": [
-    {"name":"Codeforces","handle":"sayansamantabirth2005","url":"https://codeforces.com/profile/sayansamantabirth2005","solved":null,"rating":null},
-    {"name":"LeetCode","handle":"YutaOkk0tsu","url":"https://leetcode.com/u/YutaOkk0tsu/","solved":null,"rating":null},
-    {"name":"CodeChef","handle":"sayan1e9plus7","url":"https://www.codechef.com/users/sayan1e9plus7","solved":null,"rating":null},
-    {"name":"Codolio","handle":"SayanCoder1e9_05","url":"https://codolio.com/profile/SayanCoder1e9_05","solved":null,"rating":null,"note":"Aggregate profile; excluded from totals to avoid double counting."}
-  ]
+    {
+      "name": "Codeforces",
+      "handle": "sayansamantabirth2005",
+      "url": "https://codeforces.com/profile/sayansamantabirth2005",
+      "rating": 1426,
+      "rank": "specialist",
+      "max_rating": 1426,
+      "solved": 400,
+      "last_success_at": "2026-12-27T17:57:39.998351+00:00"
+    },
+    {
+      "name": "LeetCode",
+      "handle": "YutaOkk0tsu",
+      "url": "https://leetcode.com/u/YutaOkk0tsu/",
+      "solved": 843,
+      "easy": 290,
+      "medium": 444,
+      "hard": 109,
+      "ranking": 62507,
+      "last_success_at": "2026-12-27T17:57:40.160239+00:00"
+    },
+    {
+      "name": "CodeChef",
+      "handle": "sayan1e9plus7",
+      "url": "https://www.codechef.com/users/sayan1e9plus7",
+      "solved": 302,
+      "rating": 1674,
+      "last_success_at": "2026-12-27T17:57:40.536581+00:00"
+    },
+    {
+      "name": "Codolio",
+      "handle": "SayanCoder1e9_05",
+      "url": "https://codolio.com/profile/SayanCoder1e9_05",
+      "solved": null,
+      "rating": null,
+      "note": "Aggregate profile; excluded from totals to avoid cross-platform double counting."
+    }
+  ],
+  "total_note": "Sum of individual platform totals; duplicates across sites may exist."
 }
