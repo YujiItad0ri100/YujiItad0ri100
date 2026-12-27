@@ -25,10 +25,10 @@ I enjoy understanding how software works beneath the abstraction layer and turni
 
 | Project | What it explores |
 |---|---|
-| [Local File Search Engine](https://github.com/YujiItad0ri100/Sayan-Search-Engine) | Inverted indexing, SQLite persistence, exact, multi-word and fuzzy search |
+| [Search Engine](https://github.com/YujiItad0ri100/Search-Engiene-built-from-scratch) | Search-engine implementation built from scratch |
 | [Nebula](https://github.com/YujiItad0ri100/Nebula) | Distributed computing, workers, coordination and task execution |
 | [RaftKV](https://github.com/YujiItad0ri100/RaftKv) | Consensus, replication and fault-tolerant key-value storage |
-| [MailForge](https://github.com/YujiItad0ri100/MailForge) | Email-service architecture, networking and backend engineering |
+| [MailForge · in progress](https://github.com/YujiItad0ri100/MailForge) | Planning an email-service architecture, networking and backend engineering |
 | [AI Job Hunter](https://github.com/YujiItad0ri100/AI-Job-Hunter) | AI-assisted job discovery and automation |
 | [Version Control System](https://github.com/YujiItad0ri100/Version--Control-system) | Systems programming and version-control fundamentals |
 
