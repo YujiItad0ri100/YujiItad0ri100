@@ -1,22 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="76" viewBox="0 0 900 76" role="img" aria-labelledby="title desc">
-<title id="title">Sayan Samanta — engineering interests</title>
-<desc id="desc">Animated engineering interests: building systems, backend and distributed systems, databases and operating systems, and AI infrastructure.</desc>
-<rect width="900" height="76" rx="12" fill="#0d1626"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="112" viewBox="0 0 1000 112" role="img" aria-labelledby="title desc">
+<title id="title">Sayan Samanta — animated software engineering introduction</title>
+<desc id="desc">A typewriter animation introducing Sayan and cycling through his interests in backend engineering, distributed systems, databases, AI infrastructure, and projects including Nebula, RaftKV, a local search engine, and AI Job Hunter.</desc>
+<rect width="1000" height="112" rx="14" fill="#0d1626"/>
+<circle cx="30" cy="29" r="5" fill="#6ee7b7"/>
+<circle cx="48" cy="29" r="5" fill="#8ab4ff"/>
+<circle cx="66" cy="29" r="5" fill="#f6bd60"/>
 <style>
-  text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 24px; font-weight: 600; fill: #8ab4ff; opacity: 0; }
+  text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 25px; font-weight: 650; }
+  .base { fill: #8ab4ff; }
   .accent { fill: #6ee7b7; }
-  .line1 { animation: show 12s infinite; }
-  .line2 { animation: show 12s infinite 3s; }
-  .line3 { animation: show 12s infinite 6s; }
-  .line4 { animation: show 12s infinite 9s; }
-  @keyframes show {
-    0%, 4% { opacity: 0; }
-    7%, 23% { opacity: 1; }
-    26%, 100% { opacity: 0; }
+  .line { opacity: 0; }
+  .one { animation: one 24s infinite; }
+  .two { animation: two 24s infinite; }
+  .three { animation: three 24s infinite; }
+  .four { animation: four 24s infinite; }
+  .five { animation: five 24s infinite; }
+  @keyframes one {
+    0%, 2% { opacity: 1; clip-path: inset(0 100% 0 0); }
+    5%, 18% { opacity: 1; clip-path: inset(0 0 0 0); }
+    20%, 100% { opacity: 0; clip-path: inset(0 0 0 0); }
+  }
+  @keyframes two {
+    0%, 20% { opacity: 0; clip-path: inset(0 100% 0 0); }
+    23%, 38% { opacity: 1; clip-path: inset(0 0 0 0); }
+    40%, 100% { opacity: 0; }
+  }
+  @keyframes three {
+    0%, 40% { opacity: 0; clip-path: inset(0 100% 0 0); }
+    43%, 58% { opacity: 1; clip-path: inset(0 0 0 0); }
+    60%, 100% { opacity: 0; }
+  }
+  @keyframes four {
+    0%, 60% { opacity: 0; clip-path: inset(0 100% 0 0); }
+    63%, 78% { opacity: 1; clip-path: inset(0 0 0 0); }
+    80%, 100% { opacity: 0; }
+  }
+  @keyframes five {
+    0%, 80% { opacity: 0; clip-path: inset(0 100% 0 0); }
+    83%, 98% { opacity: 1; clip-path: inset(0 0 0 0); }
+    100% { opacity: 0; }
   }
 </style>
-<text class="line1" x="24" y="46">I enjoy building <tspan class="accent">systems from scratch</tspan>.</text>
-<text class="line2" x="24" y="46">Exploring <tspan class="accent">backend &amp; distributed systems</tspan>.</text>
-<text class="line3" x="24" y="46">Learning <tspan class="accent">databases, OS &amp; networking</tspan>.</text>
-<text class="line4" x="24" y="46">Interested in <tspan class="accent">AI infrastructure</tspan>.</text>
+<text class="line one" x="30" y="76"><tspan class="base">Hi, I'm </tspan><tspan class="accent">Sayan Samanta</tspan><tspan class="base">.</tspan></text>
+<text class="line two" x="30" y="76"><tspan class="base">I build </tspan><tspan class="accent">backend systems</tspan><tspan class="base"> and tools from scratch.</tspan></text>
+<text class="line three" x="30" y="76"><tspan class="base">Exploring </tspan><tspan class="accent">distributed systems, databases</tspan><tspan class="base"> &amp; system design.</tspan></text>
+<text class="line four" x="30" y="76"><tspan class="base">Interested in </tspan><tspan class="accent">AI engineering &amp; infrastructure</tspan><tspan class="base">.</tspan></text>
+<text class="line five" x="30" y="76"><tspan class="base">Building </tspan><tspan class="accent">Nebula, RaftKV, Search Engine</tspan><tspan class="base"> &amp; AI tools.</tspan></text>
+<rect x="30" y="94" width="940" height="2" rx="1" fill="#26364e"/>
+<rect x="30" y="94" width="940" height="2" rx="1" fill="#6ee7b7" opacity=".75">
+  <animate attributeName="width" values="0;940;0" keyTimes="0;0.5;1" dur="24s" repeatCount="indefinite"/>
+</rect>
 </svg>
