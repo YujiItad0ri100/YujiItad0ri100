@@ -67,11 +67,11 @@ def codechef():
     try:
         html = requests.get(item["url"], headers=HEADERS, timeout=TIMEOUT).text
         # CodeChef has no stable public JSON profile API; parse the public profile label.
-        match = re.search(r"Total\\s+Problems\\s+Solved\\s*</[^>]+>\\s*<[^>]*>\\s*([\\d,]+)", html, re.I)
+        match = re.search(r"Total\s+Problems\s+Solved\s*</[^>]+>\s*<[^>]*>\s*([\d,]+)", html, re.I)
         if not match:
-            match = re.search(r"Total Problems Solved[^0-9]{0,160}([\\d,]+)", html, re.I | re.S)
-        rating = re.search(r'class="rating-number"[^>]*>\\s*(\\d+)', html, re.I)
-        stars = re.search(r"(\\d)★", html)
+            match = re.search(r"Total Problems Solved[^0-9]{0,160}([\d,]+)", html, re.I | re.S)
+        rating = re.search(r'class="rating-number"[^>]*>\s*(\d+)', html, re.I)
+        stars = re.search(r"(\d)★", html)
         if match:
             item["solved"] = int(match.group(1).replace(",", ""))
         if rating:
