@@ -5,18 +5,10 @@
 
 <div align="center">
 
-# Hey, I'm Sayan Samanta 👋
+<img src="https://raw.githubusercontent.com/YujiItad0ri100/YujiItad0ri100/main/assets/typing.svg" width="100%" alt="Animated introduction about Sayan Samanta's software engineering interests and projects" />
 
-### Software Engineer • Systems & Backend • AI Engineering
-
-<img src="https://raw.githubusercontent.com/YujiItad0ri100/YujiItad0ri100/main/assets/typing.svg" width="100%" alt="Animated introduction" />
-
-<p>
-  <a href="https://github.com/YujiItad0ri100"><img src="https://raw.githubusercontent.com/YujiItad0ri100/YujiItad0ri100/main/assets/github-profile.svg" width="180" height="40" alt="Explore GitHub profile" /></a>
-  <a href="https://codeforces.com/profile/sayansamantabirth2005"><img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
-  <a href="https://leetcode.com/u/YutaOkk0tsu/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="https://www.codechef.com/users/sayan1e9plus7"><img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef" alt="CodeChef" /></a>
-  <a href="https://github.com/YujiItad0ri100?tab=repositories"><img src="https://raw.githubusercontent.com/YujiItad0ri100/YujiItad0ri100/main/assets/featured-projects.svg" width="220" height="48" alt="Explore featured projects" /></a>
+<p align="center">
+  <strong>Backend Engineering</strong> · <strong>Distributed Systems</strong> · <strong>Databases</strong> · <strong>AI Engineering</strong>
 </p>
 
 
@@ -130,10 +122,7 @@ A few projects that represent the areas I enjoy working in:
 
 <div align="center">
 
-<a href="https://github.com/YujiItad0ri100?tab=repositories">
-  <img src="https://raw.githubusercontent.com/YujiItad0ri100/YujiItad0ri100/main/assets/github-profile.svg" width="220" height="48" alt="Explore GitHub profile and repositories" />
-</a>
-<p>Explore my <a href="https://github.com/YujiItad0ri100?tab=repositories">repositories</a> and <a href="https://github.com/YujiItad0ri100?tab=activity">recent activity</a> directly on GitHub.</p>
+<p>Browse my <a href="https://github.com/YujiItad0ri100?tab=repositories">repositories and engineering projects</a>, or view my <a href="https://github.com/YujiItad0ri100?tab=activity">recent GitHub activity</a>.</p>
 
 </div>
 
