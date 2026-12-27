@@ -1,6 +1,10 @@
 name: Update coding statistics
 
 on:
+  push:
+    paths:
+      - "scripts/fetch_stats.py"
+      - ".github/workflows/update-coding-stats.yml"
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:
