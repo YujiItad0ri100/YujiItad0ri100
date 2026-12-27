@@ -106,6 +106,22 @@ A few projects that represent the areas I enjoy working in:
 
 ---
 
+## 📈 Interactive CP Dashboard
+
+Explore a sortable, multi-platform view of my competitive programming progress, ratings, and problem-solving statistics.
+
+<p align="center">
+  <a href="https://yujiitad0ri100.github.io/YujiItad0ri100/">
+    <img src="https://img.shields.io/badge/Open-Interactive_CP_Dashboard-2563eb?style=for-the-badge&logo=github" alt="Open interactive CP dashboard" />
+  </a>
+</p>
+
+## 🔗 Coding Profiles
+
+- [LeetCode — YutaOkk0tsu](https://leetcode.com/u/YutaOkk0tsu/)
+- [CodeChef — say an1e9plus7](https://www.codechef.com/users/sayan1e9plus7)
+- [Codolio — SayanCoder1e9_05](https://codolio.com/profile/SayanCoder1e9_05)
+
 ## 🧠 Competitive Programming
 
 <div align="center">
