@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:06:42.340193+00:00",
+  "updated_at": "2027-01-02T13:39:40.034857+00:00",
   "successful_platforms": 3,
   "platforms": [
     {
@@ -10,7 +10,7 @@
       "rank": "specialist",
       "max_rating": 1426,
       "solved": 400,
-      "last_success_at": "2027-01-02T06:06:41.717990+00:00"
+      "last_success_at": "2027-01-02T13:39:39.304967+00:00"
     },
     {
       "name": "LeetCode",
@@ -20,8 +20,8 @@
       "easy": 292,
       "medium": 444,
       "hard": 109,
-      "ranking": 62100,
-      "last_success_at": "2027-01-02T06:06:41.852557+00:00"
+      "ranking": 62173,
+      "last_success_at": "2027-01-02T13:39:39.582549+00:00"
     },
     {
       "name": "CodeChef",
@@ -29,7 +29,7 @@
       "url": "https://www.codechef.com/users/sayan1e9plus7",
       "solved": 331,
       "rating": 1674,
-      "last_success_at": "2027-01-02T06:06:42.339425+00:00"
+      "last_success_at": "2027-01-02T13:39:40.034187+00:00"
     },
     {
       "name": "Codolio",
